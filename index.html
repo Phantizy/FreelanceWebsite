@@ -1,280 +1,537 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="utf-8">
-    <title>Elijah Phillips</title>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <meta content="" name="keywords">
-    <meta content="" name="description">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Elijah Phillips - IT Professional, Web Developer, Cybersecurity and Software Development Portfolio">
+    <meta name="author" content="Elijah Phillips">
 
-    <!-- Favicon -->
+    <title>Elijah Phillips | IT Professional & Developer</title>
+
     <link href="img/favicon.ico" rel="icon">
 
-    <!-- Google Web Fonts -->
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&family=Roboto:wght@500;700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&family=Roboto:wght@500;700&display=swap" rel="stylesheet">
 
-    <!-- Icon Font Stylesheet -->
+    <!-- Icons -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
 
-    <!-- Libraries Stylesheet -->
+    <!-- Libraries -->
     <link href="lib/animate/animate.min.css" rel="stylesheet">
     <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
     <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
 
-    <!-- Customized Bootstrap Stylesheet -->
+    <!-- Bootstrap -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
 
-    <!-- Template Stylesheet -->
+    <!-- Main Stylesheet -->
     <link href="css/style.css" rel="stylesheet">
 </head>
 
 <body>
-    <!-- Spinner Start -->
+
+    <!-- Spinner -->
     <div id="spinner"
         class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
-        <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;"></div>
+        <div class="spinner-border text-primary" role="status">
+            <span class="visually-hidden">Loading...</span>
+        </div>
     </div>
-    <!-- Spinner End -->
 
-
-    <!-- Topbar Start -->
+    <!-- Topbar -->
     <div class="container-fluid bg-primary text-white d-none d-lg-flex">
         <div class="container py-3">
             <div class="d-flex align-items-center">
                 <a href="index.html">
                     <h2 class="text-white fw-bold m-0">Elijah Phillips</h2>
                 </a>
-                <div class="ms-auto d-flex align-items-center">
-                    <div class="ms-3 d-flex">
-                        <a class="btn btn-sm-square btn-light text-primary rounded-circle ms-2" href="https://www.linkedin.com/in/elijah-phillips-49b803166/" target="_blank"><i
-                                class="fab fa-linkedin-in"></i></a>
-                    </div>
+
+                <div class="ms-auto">
+                    <a class="btn btn-sm-square btn-light text-primary rounded-circle"
+                       href="https://www.linkedin.com/in/elijah-phillips-49b803166/"
+                       target="_blank" rel="noopener noreferrer"
+                       aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
                 </div>
             </div>
         </div>
     </div>
-    <!-- Topbar End -->
 
-
-    <!-- Navbar Start -->
+    <!-- Responsive Navbar -->
     <div class="container-fluid bg-white sticky-top">
         <div class="container">
-            <nav class="navbar navbar-expand-lg bg-white navbar-light p-lg-0">
+
+            <nav class="navbar navbar-expand-lg bg-white navbar-light py-2">
+
                 <a href="index.html" class="navbar-brand d-lg-none">
-                    <h1 class="fw-bold m-0">Elijah Phillips</h1>
+                    <h3 class="fw-bold m-0">Elijah Phillips</h3>
                 </a>
-                <button type="button" class="navbar-toggler me-0" data-bs-toggle="collapse"
-                    data-bs-target="#navbarCollapse">
+
+                <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarCollapse"
+                    aria-controls="navbarCollapse"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
                     <span class="navbar-toggler-icon"></span>
                 </button>
+
                 <div class="collapse navbar-collapse" id="navbarCollapse">
+
                     <div class="navbar-nav">
                         <a href="index.html" class="nav-item nav-link active">Home</a>
                         <a href="about.html" class="nav-item nav-link">About</a>
                     </div>
-                    <div class="ms-auto d-none d-lg-block">
-                        <a href="resume/Elijah_Phillips_Resume.pdf" class="btn btn-primary rounded-pill py-2 px-3" target="_blank" rel="noopener noreferrer">Updated Resume</a>
-                        <a href="https://github.com/Phantizy" target="_blank" class="btn btn-primary rounded-pill py-2 px-3">Github</a>
-                        <a href="mailto:elijahlphillips@gmail.com" target="_blank" class="btn btn-primary rounded-pill py-2 px-3">Email</a>
-                        <button id="darkModeToggle" class="btn btn-outline-light d-block d-md-inline-block ms-auto">🌙 Dark Mode</button>
+
+                    <!-- Navigation Actions: Visible on Desktop and Mobile -->
+                    <div class="navbar-actions ms-lg-auto d-flex flex-column flex-lg-row align-items-stretch align-items-lg-center gap-2 py-3 py-lg-0">
+
+                        <a href="resume/Elijah_Phillips_Resume new.docx"
+                           class="btn btn-primary rounded-pill px-3"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <i class="fas fa-file-pdf me-1"></i> Updated Resume
+                        </a>
+
+                        <a href="https://github.com/Phantizy"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn btn-primary rounded-pill px-3">
+                            <i class="fab fa-github me-1"></i> Github
+                        </a>
+
+                        <a href="mailto:elijahlphillips@gmail.com"
+                           class="btn btn-primary rounded-pill px-3">
+                            <i class="fas fa-envelope me-1"></i> Email
+                        </a>
+
+                        <button id="darkModeToggle"
+                            type="button"
+                            class="btn btn-outline-primary rounded-pill px-3">
+                            🌙 Dark Mode
+                        </button>
+
                     </div>
                 </div>
             </nav>
         </div>
     </div>
-    <!-- Navbar End -->
 
-
-    <!-- Carousel Start -->
+    <!-- Carousel -->
     <div class="container-fluid px-0 mb-5">
         <div id="header-carousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
             <div class="carousel-inner">
+
                 <div class="carousel-item active">
-                    <img class="w-100" src="img/banner.png" alt="Banner">
+                    <img class="w-100" src="img/banner.png" alt="Portfolio banner">
+
                     <div class="carousel-caption">
                         <div class="container">
                             <div class="row justify-content-start">
                                 <div class="col-lg-7 text-start">
-                                    <p class="fs-4 text-white animated slideInLeft"><strong>LinkedIn</strong>
+
+                                    <p class="fs-4 text-white animated slideInLeft">
+                                        <strong>LinkedIn</strong>
                                     </p>
-                                    <h1 class="display-1 text-white mb-5 animated slideInLeft">Here's a link to my Linkedin</h1>
-                                    <a href="https://www.linkedin.com/in/elijah-phillips-49b803166/" target="_blank"
-                                        class="btn btn-primary rounded-pill py-3 px-5 animated slideInLeft">Linkedin</a>
+
+                                    <h1 class="display-1 text-white mb-5 animated slideInLeft">
+                                        Here's a link to my LinkedIn
+                                    </h1>
+
+                                    <a href="https://www.linkedin.com/in/elijah-phillips-49b803166/"
+                                       target="_blank"
+                                       rel="noopener noreferrer"
+                                       class="btn btn-primary rounded-pill py-3 px-5">
+                                        LinkedIn
+                                    </a>
+
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
+
                 <div class="carousel-item">
-                    <img class="w-100" src="img/banner.png" alt="Banner">
+                    <img class="w-100" src="img/banner.png" alt="Portfolio banner">
+
                     <div class="carousel-caption">
                         <div class="container">
                             <div class="row justify-content-end">
                                 <div class="col-lg-7 text-end">
-                                    <p class="fs-4 text-white animated slideInLeft"><strong>Instagram</strong>
+
+                                    <p class="fs-4 text-white animated slideInLeft">
+                                        <strong>Instagram</strong>
                                     </p>
-                                    <h1 class="display-1 text-white mb-5 animated slideInLeft">Here's a link to my Instagram</h1>
-                                    <a href="https://www.instagram.com/elijah_codes/" target="_blank"
-                                        class="btn btn-primary rounded-pill py-3 px-5 animated slideInLeft">Instagram</a>
+
+                                    <h1 class="display-1 text-white mb-5 animated slideInLeft">
+                                        Here's a link to my Instagram
+                                    </h1>
+
+                                    <a href="https://www.instagram.com/elijah_codes/"
+                                       target="_blank"
+                                       rel="noopener noreferrer"
+                                       class="btn btn-primary rounded-pill py-3 px-5">
+                                        Instagram
+                                    </a>
+
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
+
             </div>
-            <button class="carousel-control-prev" type="button" data-bs-target="#header-carousel" data-bs-slide="prev">
+
+            <button class="carousel-control-prev" type="button"
+                data-bs-target="#header-carousel" data-bs-slide="prev">
                 <span class="carousel-control-prev-icon" aria-hidden="true"></span>
                 <span class="visually-hidden">Previous</span>
             </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#header-carousel" data-bs-slide="next">
+
+            <button class="carousel-control-next" type="button"
+                data-bs-target="#header-carousel" data-bs-slide="next">
                 <span class="carousel-control-next-icon" aria-hidden="true"></span>
                 <span class="visually-hidden">Next</span>
             </button>
+
         </div>
     </div>
-    <!-- Carousel End -->
 
-
-    <!-- Features Start -->
+    <!-- Skills -->
     <div class="container-xxl py-5">
         <div class="container">
-            <center><p class="fs-5 fw-medium text-primary">Skills</p></center>
-            <div class="row g-0 feature-row">
-                <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.1s">
-                    <div class="feature-item border h-100 p-5">
-                        <div class="btn-square bg-light rounded-circle mb-4" style="width: 64px; height: 64px;">
-                            <img class="img-fluid" src="img/icon/icon-1.png" alt="Icon">
+
+            <div class="text-center">
+                <p class="fs-5 fw-medium text-primary">Skills</p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-3 wow fadeIn">
+                    <div class="feature-item border h-100 p-4">
+                        <div class="btn-square bg-light rounded-circle mb-4" style="width:64px;height:64px;">
+                            <img class="img-fluid" src="img/icon/icon-1.png" alt="Frontend icon">
                         </div>
-                        <h5 class="mb-3">Frontend</h5>
-                        <p class="mb-0">HTML, CSS, Javascript, React.js, JSON, Bootstrap</HTMl></p>
+                        <h5>Frontend</h5>
+                        <p>HTML, CSS, JavaScript, React.js, JSON, Bootstrap</p>
                     </div>
                 </div>
-                <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.3s">
-                    <div class="feature-item border h-100 p-5">
-                        <div class="btn-square bg-light rounded-circle mb-4" style="width: 64px; height: 64px;">
-                            <img class="img-fluid" src="img/icon/icon-2.png" alt="Icon">
+
+                <div class="col-md-6 col-lg-3 wow fadeIn">
+                    <div class="feature-item border h-100 p-4">
+                        <div class="btn-square bg-light rounded-circle mb-4" style="width:64px;height:64px;">
+                            <img class="img-fluid" src="img/icon/icon-2.png" alt="Backend icon">
                         </div>
-                        <h5 class="mb-3">Backend</h5>
-                        <p class="mb-0">Java, Python, Git, Github</p>
+                        <h5>Backend</h5>
+                        <p>Java, Python, Git, GitHub</p>
                     </div>
                 </div>
-                <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.5s">
-                    <div class="feature-item border h-100 p-5">
-                        <div class="btn-square bg-light rounded-circle mb-4" style="width: 64px; height: 64px;">
-                            <img class="img-fluid" src="img/icon/icon-3.png" alt="Icon">
+
+                <div class="col-md-6 col-lg-3 wow fadeIn">
+                    <div class="feature-item border h-100 p-4">
+                        <div class="btn-square bg-light rounded-circle mb-4" style="width:64px;height:64px;">
+                            <img class="img-fluid" src="img/icon/icon-3.png" alt="Android development icon">
                         </div>
-                        <h5 class="mb-3">Android App Development</h5>
-                        <p class="mb-0">Java, XML, Android Studio, API</p>
+                        <h5>Android App Development</h5>
+                        <p>Java, XML, Android Studio, APIs</p>
                     </div>
                 </div>
-                <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.7s">
-                    <div class="feature-item border h-100 p-5">
-                        <div class="btn-square bg-light rounded-circle mb-4" style="width: 64px; height: 64px;">
-                            <img class="img-fluid" src="img/icon/icon-4.png" alt="Icon">
+
+                <div class="col-md-6 col-lg-3 wow fadeIn">
+                    <div class="feature-item border h-100 p-4">
+                        <div class="btn-square bg-light rounded-circle mb-4" style="width:64px;height:64px;">
+                            <img class="img-fluid" src="img/icon/icon-4.png" alt="Cybersecurity icon">
                         </div>
-                        <h5 class="mb-3">Cybersecurity</h5>
-                        <p class="mb-0">Linux, Powershell, Scripting, Windows</p>
+                        <h5>Cybersecurity</h5>
+                        <p>Linux, PowerShell, Scripting, Windows</p>
                     </div>
                 </div>
-            </div>
-        </div>
-    </div>
-    <!-- Features End -->
 
-
-    <div class="container-xxl pt-5">
-        <center><p class="fs-5 fw-medium text-primary">Degrees</p></center>
-
-        <div class="certifications-container d-flex flex-wrap gap-4">
-            <div class="cert-box">
-                <img src="degree/WGU Masters Diploma.jpg" alt="Masters Degree">
-            </div>
-            <div class="cert-box">
-                <img src="degree/WGU Bachelors Diploma.jpg" alt="Bachelors Degree">
-            </div>
-            <div class="cert-box">
-                <img src="degree/Associate Degree VPCC.jpg" alt="Associate Degree VPCC">
-            </div>
-    </div>
-    
-    <div class="container-xxl pt-5">
-        <p class="fs-5 fw-medium text-primary"><center>Certifications / Certificates </center></p>
-
-        <div class="certifications-container">
-            <div class="cert-box">
-                <embed src="certs/CompTIA CySA+ ce certificate.pdf" type="application/pdf">
-            </div>
-            <div class="cert-box">
-                <embed src="certs/CompTIA Linux+ ce certificate.pdf" type="application/pdf">
-            </div>
-            <div class="cert-box">
-                <embed src="certs/CompTIA Security+ ce certificate.pdf" type="application/pdf">
-            </div>
-            <div class="cert-box">
-                <embed src="certs/CompTIA Network+ ce certificate.pdf" type="application/pdf">
-            </div>
-            <div class="cert-box">
-                <embed src="certs/CompTIA A+ ce certificate.pdf" type="application/pdf">
-            </div>
-            <div class="cert-box">
-                <embed src="certs/CompTIA Project+ certificate.pdf" type="application/pdf">
-            </div>
-            <div class="cert-box">
-                <embed src="certs/CompTIA Security Analytics Professional – CSAP certificate.pdf" type="application/pdf">
-            </div>
-            <div class="cert-box">
-                <embed src="certs/CompTIA Linux Network Professional - CLNP certificate.pdf" type="application/pdf">
-            </div>
-            <div class="cert-box">
-                <embed src="certs/CompTIA Systems Support Specialist – CSSS certificate.pdf" type="application/pdf">
-            </div>
-            <div class="cert-box">
-                <embed src="certs/CompTIA Secure Infrastructure Specialist – CSIS.pdf" type="application/pdf">
-            </div>
-            <div class="cert-box">
-                <embed src="certs/CompTIA IT Operations Specialist – CIOS.pdf" type="application/pdf">
-            </div>
-            <div class="cert-box">
-                <embed src="certs/AWS Certified Cloud Practitioner certificate.pdf" type="application/pdf">
-            </div>
-        </div>
-        <br>
-        <div class="certifications-container d-flex flex-wrap gap-4">
-            <div class="cert-box">
-                <img src="degree/Cybersecuirty for Enterprise.jpg" alt="Cybersecurity for Enterprise">
-            </div>
-            <div class="cert-box">
-                <img src="degree/Cybersecuirty for Networking Foundations.jpg" alt="Cybersecurity for Networking Foundations">
-            </div>
-            <div class="cert-box">
-                <img src="degree/Cybersecurity for Local Area Networks cert.jpg" alt="Cybersecurity for LANs">
             </div>
         </div>
     </div>
 
-    <!-- Project Start -->
+    <!-- Degrees -->
     <div class="container-xxl pt-5">
         <div class="container">
-            <div class="text-center text-md-start pb-5 pb-md-0 wow fadeInUp" data-wow-delay="0.1s"
-                style="max-width: 500px;">
-                <p class="fs-5 fw-medium text-primary">Projects</p>
-                <h1 class="display-5 mb-5">Here are some of the projects i've built</h1>
+
+            <div class="text-center mb-4">
+                <p class="fs-5 fw-medium text-primary">Degrees</p>
             </div>
-            <div class="owl-carousel project-carousel wow fadeInUp" data-wow-delay="0.1s">
+
+            <div class="row g-4">
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="cert-box">
+                        <img class="img-fluid w-100"
+                            src="degree/WGU Masters Diploma.jpg"
+                            alt="Master's degree diploma">
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="cert-box">
+                        <img class="img-fluid w-100"
+                            src="degree/WGU Bachelors Diploma.jpg"
+                            alt="Bachelor's degree diploma">
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="cert-box">
+                        <img class="img-fluid w-100"
+                            src="degree/Associate Degree VPCC.jpg"
+                            alt="Associate degree diploma">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Certifications -->
+    <div class="container-xxl pt-5">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <p class="fs-5 fw-medium text-primary">Certifications / Certificates</p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- CySA+ -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="cert-box">
+                        <h5>CompTIA CySA+</h5>
+                        <iframe class="pdf-viewer"
+                            src="certs/CompTIA CySA+ ce certificate.pdf"
+                            title="CompTIA CySA+ Certificate"
+                            loading="lazy"></iframe>
+                        <div class="pdf-buttons">
+                            <a href="certs/CompTIA CySA+ ce certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View PDF</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Linux+ -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="cert-box">
+                        <h5>CompTIA Linux+</h5>
+                        <iframe class="pdf-viewer"
+                            src="certs/CompTIA Linux+ ce certificate.pdf"
+                            title="CompTIA Linux+ Certificate"
+                            loading="lazy"></iframe>
+                        <div class="pdf-buttons">
+                            <a href="certs/CompTIA Linux+ ce certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View PDF</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Security+ -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="cert-box">
+                        <h5>CompTIA Security+</h5>
+                        <iframe class="pdf-viewer"
+                            src="certs/CompTIA Security+ ce certificate.pdf"
+                            title="CompTIA Security+ Certificate"
+                            loading="lazy"></iframe>
+                        <div class="pdf-buttons">
+                            <a href="certs/CompTIA Security+ ce certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View PDF</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Network+ -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="cert-box">
+                        <h5>CompTIA Network+</h5>
+                        <iframe class="pdf-viewer"
+                            src="certs/CompTIA Network+ ce certificate.pdf"
+                            title="CompTIA Network+ Certificate"
+                            loading="lazy"></iframe>
+                        <div class="pdf-buttons">
+                            <a href="certs/CompTIA Network+ ce certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View PDF</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- A+ -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="cert-box">
+                        <h5>CompTIA A+</h5>
+                        <iframe class="pdf-viewer"
+                            src="certs/CompTIA A+ ce certificate.pdf"
+                            title="CompTIA A+ Certificate"
+                            loading="lazy"></iframe>
+                        <div class="pdf-buttons">
+                            <a href="certs/CompTIA A+ ce certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View PDF</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project+ -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="cert-box">
+                        <h5>CompTIA Project+</h5>
+                        <iframe class="pdf-viewer"
+                            src="certs/CompTIA Project+ certificate.pdf"
+                            title="CompTIA Project+ Certificate"
+                            loading="lazy"></iframe>
+                        <div class="pdf-buttons">
+                            <a href="certs/CompTIA Project+ certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View PDF</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CSAP -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="cert-box">
+                        <h5>CompTIA CSAP</h5>
+                        <iframe class="pdf-viewer"
+                            src="certs/CompTIA Security Analytics Professional – CSAP certificate.pdf"
+                            title="CompTIA CSAP Certificate"
+                            loading="lazy"></iframe>
+                        <div class="pdf-buttons">
+                            <a href="certs/CompTIA Security Analytics Professional – CSAP certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View PDF</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CLNP -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="cert-box">
+                        <h5>CompTIA CLNP</h5>
+                        <iframe class="pdf-viewer"
+                            src="certs/CompTIA Linux Network Professional - CLNP certificate.pdf"
+                            title="CompTIA CLNP Certificate"
+                            loading="lazy"></iframe>
+                        <div class="pdf-buttons">
+                            <a href="certs/CompTIA Linux Network Professional - CLNP certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View PDF</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CSSS -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="cert-box">
+                        <h5>CompTIA CSSS</h5>
+                        <iframe class="pdf-viewer"
+                            src="certs/CompTIA Systems Support Specialist – CSSS certificate.pdf"
+                            title="CompTIA CSSS Certificate"
+                            loading="lazy"></iframe>
+                        <div class="pdf-buttons">
+                            <a href="certs/CompTIA Systems Support Specialist – CSSS certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View PDF</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CSIS -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="cert-box">
+                        <h5>CompTIA CSIS</h5>
+                        <iframe class="pdf-viewer"
+                            src="certs/CompTIA Secure Infrastructure Specialist – CSIS.pdf"
+                            title="CompTIA CSIS Certificate"
+                            loading="lazy"></iframe>
+                        <div class="pdf-buttons">
+                            <a href="certs/CompTIA Secure Infrastructure Specialist – CSIS.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View PDF</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CIOS -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="cert-box">
+                        <h5>CompTIA CIOS</h5>
+                        <iframe class="pdf-viewer"
+                            src="certs/CompTIA IT Operations Specialist – CIOS.pdf"
+                            title="CompTIA CIOS Certificate"
+                            loading="lazy"></iframe>
+                        <div class="pdf-buttons">
+                            <a href="certs/CompTIA IT Operations Specialist – CIOS.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View PDF</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AWS -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="cert-box">
+                        <h5>AWS Cloud Practitioner</h5>
+                        <iframe class="pdf-viewer"
+                            src="certs/AWS Certified Cloud Practitioner certificate.pdf"
+                            title="AWS Cloud Practitioner Certificate"
+                            loading="lazy"></iframe>
+                        <div class="pdf-buttons">
+                            <a href="certs/AWS Certified Cloud Practitioner certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View PDF</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Additional Certificates -->
+    <div class="container-xxl pt-5">
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="cert-box">
+                        <img class="img-fluid w-100" src="degree/Cybersecuirty for Enterprise.jpg" alt="Cybersecurity for Enterprise Certificate">
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="cert-box">
+                        <img class="img-fluid w-100" src="degree/Cybersecuirty for Networking Foundations.jpg" alt="Cybersecurity for Networking Foundations Certificate">
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="cert-box">
+                        <img class="img-fluid w-100" src="degree/Cybersecurity for Local Area Networks cert.jpg" alt="Cybersecurity for Local Area Networks Certificate">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Projects -->
+    <div class="container-xxl pt-5">
+        <div class="container">
+
+            <div class="text-center text-md-start pb-5">
+                <p class="fs-5 fw-medium text-primary">Projects</p>
+                <h2 class="display-5 mb-3">Here are some of the projects I've built</h2>
+            </div>
+
+            <div class="owl-carousel project-carousel">
+
                 <div class="project-item mb-5">
                     <div class="position-relative">
-                        <img class="img-fluid" src="img/bitcoin.jpg" alt="bitcoin logo">
+                        <img class="img-fluid" src="img/bitcoin.jpg" alt="Bitcoin logo">
                         <div class="project-overlay">
-                            <a class="btn btn-lg-square btn-light rounded-circle m-1" href="img/bitcoin.jpg"
-                                data-lightbox="project"><i class="fa fa-eye"></i></a>
-                            <a class="btn btn-lg-square btn-light rounded-circle m-1" href="https://github.com/Phantizy/BitcoinTracker"><i
-                                    class="fa fa-link"></i></a>
+                            <a class="btn btn-lg-square btn-light rounded-circle m-1"
+                               href="img/bitcoin.jpg" data-lightbox="project" aria-label="View Bitcoin image">
+                                <i class="fa fa-eye"></i>
+                            </a>
+                            <a class="btn btn-lg-square btn-light rounded-circle m-1"
+                               href="https://github.com/Phantizy/BitcoinTracker"
+                               target="_blank" rel="noopener noreferrer" aria-label="Bitcoin Tracker GitHub">
+                                <i class="fa fa-link"></i>
+                            </a>
                         </div>
                     </div>
                     <div class="p-4">
@@ -282,44 +539,62 @@
                         <span>Built using Python.</span>
                     </div>
                 </div>
+
                 <div class="project-item mb-5">
                     <div class="position-relative">
-                        <img class="img-fluid" src="img/tictactoe.png" alt="tictactoe">
+                        <img class="img-fluid" src="img/tictactoe.png" alt="Tic Tac Toe game">
                         <div class="project-overlay">
-                            <a class="btn btn-lg-square btn-light rounded-circle m-1" href="img/tictactoe.png"
-                                data-lightbox="project"><i class="fa fa-eye"></i></a>
-                            <a class="btn btn-lg-square btn-light rounded-circle m-1" href="https://github.com/Phantizy/TicTacToe"><i
-                                    class="fa fa-link"></i></a>
+                            <a class="btn btn-lg-square btn-light rounded-circle m-1"
+                               href="img/tictactoe.png" data-lightbox="project" aria-label="View Tic Tac Toe image">
+                                <i class="fa fa-eye"></i>
+                            </a>
+                            <a class="btn btn-lg-square btn-light rounded-circle m-1"
+                               href="https://github.com/Phantizy/TicTacToe"
+                               target="_blank" rel="noopener noreferrer" aria-label="Tic Tac Toe GitHub">
+                                <i class="fa fa-link"></i>
+                            </a>
                         </div>
                     </div>
                     <div class="p-4">
                         <h5>Tic Tac Toe App</h5>
-                        <span>Built using Android Studio. XML for Frontend. Java for Backend.</span>
+                        <span>Built using Android Studio, XML, and Java.</span>
                     </div>
                 </div>
+
                 <div class="project-item mb-5">
                     <div class="position-relative">
-                        <img class="img-fluid" src="img/android.png" alt="android">
+                        <img class="img-fluid" src="img/android.png" alt="Android application">
                         <div class="project-overlay">
-                            <a class="btn btn-lg-square btn-light rounded-circle m-1" href="img/android.png"
-                                data-lightbox="project"><i class="fa fa-eye"></i></a>
-                            <a class="btn btn-lg-square btn-light rounded-circle m-1" href="https://github.com/Phantizy/Catalog"><i
-                                    class="fa fa-link"></i></a>
+                            <a class="btn btn-lg-square btn-light rounded-circle m-1"
+                               href="img/android.png" data-lightbox="project" aria-label="View Android app image">
+                                <i class="fa fa-eye"></i>
+                            </a>
+                            <a class="btn btn-lg-square btn-light rounded-circle m-1"
+                               href="https://github.com/Phantizy/Catalog"
+                               target="_blank" rel="noopener noreferrer" aria-label="Catalog app GitHub">
+                                <i class="fa fa-link"></i>
+                            </a>
                         </div>
                     </div>
                     <div class="p-4">
                         <h5>Catalog App</h5>
-                        <span>Built using Android Studio. XML for Frontend. Java for Backend.</span>
+                        <span>Built using Android Studio, XML, and Java.</span>
                     </div>
                 </div>
+
                 <div class="project-item mb-5">
                     <div class="position-relative">
-                        <img class="img-fluid" src="img/python.png" alt="python logo">
+                        <img class="img-fluid" src="img/python.png" alt="Python logo">
                         <div class="project-overlay">
-                            <a class="btn btn-lg-square btn-light rounded-circle m-1" href="img/python.png"
-                                data-lightbox="project"><i class="fa fa-eye"></i></a>
-                            <a class="btn btn-lg-square btn-light rounded-circle m-1" href="https://github.com/Phantizy/WebBrowserPython"><i
-                                    class="fa fa-link"></i></a>
+                            <a class="btn btn-lg-square btn-light rounded-circle m-1"
+                               href="img/python.png" data-lightbox="project" aria-label="View Python image">
+                                <i class="fa fa-eye"></i>
+                            </a>
+                            <a class="btn btn-lg-square btn-light rounded-circle m-1"
+                               href="https://github.com/Phantizy/WebBrowserPython"
+                               target="_blank" rel="noopener noreferrer" aria-label="Python browser GitHub">
+                                <i class="fa fa-link"></i>
+                            </a>
                         </div>
                     </div>
                     <div class="p-4">
@@ -327,76 +602,78 @@
                         <span>Built using Python.</span>
                     </div>
                 </div>
+
             </div>
         </div>
     </div>
-    <!-- Project End -->
 
-   <!-- Awards Start -->
-   <div class="container-xxl pt-5">
-    <div class="container">
-        <div class="text-center text-md-start pb-5 pb-md-0 wow fadeInUp" data-wow-delay="0.1s"
-            style="max-width: 500px;">
-            <p class="fs-5 fw-medium text-primary">Awards</p>
-            <h1 class="display-5 mb-5">Awards that I received during my military career in the US Army</h1>
-        </div>
-        <div class="owl-carousel testimonial-carousel wow fadeInUp" data-wow-delay="0.1s">
-            <div class="testimonial-item rounded p-4 p-lg-5 mb-5">
-                <img class="mb-4" src="img/armylogo.png" alt="armylogo">
-                <p class="mb-4">For exemplary behavior, efficiency and fidelity in active federal military service.</p>
-                <h5>Good Conduct Medal</h5>
-                <span class="text-primary">January 2018</span>
+    <!-- Awards -->
+    <div class="container-xxl pt-5">
+        <div class="container">
+
+            <div class="text-center text-md-start pb-5">
+                <p class="fs-5 fw-medium text-primary">Awards</p>
+                <h2 class="display-5 mb-3">
+                    Awards received during my military career in the US Army
+                </h2>
             </div>
-            <div class="testimonial-item rounded p-4 p-lg-5 mb-5">
-                <img class="mb-4" src="img/armylogo.png" alt="armylogo">
-                <p class="mb-4">For outstanding achievement during Pacific Pathways rotation 17-02. SPC Phillips's hard work and
-                    dedication created a lasting partnership during multiple engagementscenarios with the Singapore
-                    and Malaysian Army's. His actions are in keeping with the finest traditions of military service and
-                    reflect great credit upon himself, The 5th Squadron, 1st Cavalry Regiment, 1st Stryker Brigade
-                    Combat Team, and the United States Army.</p>
-                <h5>Army Achievement Medal</h5>
-                <span class="text-primary">July 2017</span>
-            </div>
-            <div class="testimonial-item rounded p-4 p-lg-5 mb-5">
-                <img class="mb-4" src="img/armylogo.png" alt="armylogo">
-                <p class="mb-4">For outstanding achievement during Artic Anvil 2016. PFC Phillips technical and tactical skills during offensive and defensive operations helped defeat opposing forces and ensure the brigades' success. His actions are in keeping with the finest traditions of military service and reflect great credit upon himself, The 5th Squadron, 1st Cavalry regiment, The 1st Stryker Brigade Combat Team, and the United States Army.</h5>
-                <h5>Army Achievement Medal</h5>    
-                <span class="text-primary">August 2016</span>
-            </div>
-            <div class="testimonial-item rounded p-4 p-lg-5 mb-5">
-                <img class="mb-4" src="img/armylogo.png" alt="armylogo">
-                <p class="mb-4">For outstanding achievement during Pacific Pathways rotation 15-03, PFC Phillips hard work and dedication created a lasting partnership during multiple engagement scenarios with the Japanese self defense forces and the Republic of Korea Army. His actions are in keeping with the finest traditions of military service and reflect great credit upon himself, the 5th Squadron, 1st Calvary regiment, 1st Stryker Brigade Combat Team, and the United States Army.</p>
-                <h5>Army Achievement Medal</h5>
-                <span class="text-primary">November 2015</span>
+
+            <div class="owl-carousel testimonial-carousel">
+
+                <div class="testimonial-item rounded p-4 p-lg-5 mb-5">
+                    <img class="mb-4" src="img/armylogo.png" alt="United States Army logo">
+                    <p>For exemplary behavior, efficiency and fidelity in active federal military service.</p>
+                    <h5>Good Conduct Medal</h5>
+                    <span class="text-primary">January 2018</span>
+                </div>
+
+                <div class="testimonial-item rounded p-4 p-lg-5 mb-5">
+                    <img class="mb-4" src="img/armylogo.png" alt="United States Army logo">
+                    <p>For outstanding achievement during Pacific Pathways rotation 17-02. SPC Phillips's hard work and dedication created a lasting partnership during multiple engagement scenarios with the Singapore and Malaysian Armies. His actions reflected great credit upon himself and the United States Army.</p>
+                    <h5>Army Achievement Medal</h5>
+                    <span class="text-primary">July 2017</span>
+                </div>
+
+                <div class="testimonial-item rounded p-4 p-lg-5 mb-5">
+                    <img class="mb-4" src="img/armylogo.png" alt="United States Army logo">
+                    <p>For outstanding achievement during Arctic Anvil 2016. PFC Phillips's technical and tactical skills during offensive and defensive operations helped defeat opposing forces and ensure the brigade's success.</p>
+                    <h5>Army Achievement Medal</h5>
+                    <span class="text-primary">August 2016</span>
+                </div>
+
+                <div class="testimonial-item rounded p-4 p-lg-5 mb-5">
+                    <img class="mb-4" src="img/armylogo.png" alt="United States Army logo">
+                    <p>For outstanding achievement during Pacific Pathways rotation 15-03. PFC Phillips's hard work and dedication created a lasting partnership during multiple engagement scenarios with the Japanese Self-Defense Forces and the Republic of Korea Army.</p>
+                    <h5>Army Achievement Medal</h5>
+                    <span class="text-primary">November 2015</span>
+                </div>
+
             </div>
         </div>
     </div>
-</div>
-<!-- Awards End -->
 
-
-    <!-- Copyright Start -->
+    <!-- Footer -->
     <div class="container-fluid copyright py-4">
         <div class="container">
             <div class="row">
+
                 <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
-                    &copy; <a class="fw-medium text-light" href="">Elijah Phillips</a>, All Right Reserved.
+                    &copy; <a class="fw-medium text-light" href="index.html">Elijah Phillips</a>, All Rights Reserved.
                 </div>
+
                 <div class="col-md-6 text-center text-md-end">
-                    <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
                     Designed By <a class="fw-medium text-light" href="https://htmlcodex.com">HTML Codex</a>
                     Distributed By <a class="fw-medium text-light" href="https://themewagon.com">ThemeWagon</a>
                 </div>
+
             </div>
         </div>
     </div>
-    <!-- Copyright End -->
-
 
     <!-- Back to Top -->
-    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i
-            class="bi bi-arrow-up"></i></a>
-
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top" aria-label="Back to top">
+        <i class="bi bi-arrow-up"></i>
+    </a>
 
     <!-- JavaScript Libraries -->
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
@@ -407,8 +684,8 @@
     <script src="lib/owlcarousel/owl.carousel.min.js"></script>
     <script src="lib/lightbox/js/lightbox.min.js"></script>
 
-    <!-- Template Javascript -->
+    <!-- Main JavaScript -->
     <script src="js/main.js"></script>
-</body>
 
+</body>
 </html>

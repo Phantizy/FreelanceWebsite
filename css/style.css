@@ -216,7 +216,9 @@ body.dark-mode {
     color: #000000;
   }
 
-  .dark-mode h1, h5, a {
+  .dark-mode h1,
+.dark-mode h5,
+.dark-mode a {
     color: white;
   }
 
@@ -393,34 +395,159 @@ body.dark-mode {
 }
 
 
-/*** Certifications ***/
+/* =====================================
+   RESPONSIVE CERTIFICATIONS
+===================================== */
+
 .certifications-container {
     display: flex;
     flex-wrap: wrap;
-    gap: 16px;
     justify-content: center;
-  }
+    gap: 20px;
+}
 
-  .cert-box {
-    border: 1px solid #ccc;
-    border-radius: 8px;
+.cert-box {
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+    padding: 15px;
+    background: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
     overflow: hidden;
-    width: 500px;
-    height: 440px;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-  }
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
 
-  .cert-box embed,
-  .cert-box iframe {
-    width: 100%;
-    height: 100%;
-    border: none;
-  }
+.cert-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
 
-  .cert-box img {
+.cert-box h5 {
+    text-align: center;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.cert-box img {
+    display: block;
     width: 100%;
-    height: 100%;
-    object-fit: cover;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* PDF previews */
+.pdf-viewer,
+.cert-box iframe,
+.cert-box embed {
+    display: block;
+    width: 100%;
+    height: 400px;
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+    background: #f5f5f5;
+}
+
+/* PDF view and download buttons */
+.pdf-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.pdf-buttons .btn {
+    flex: 1 1 120px;
+    white-space: nowrap;
+}
+
+/* Responsive navbar action buttons */
+.navbar-actions {
+    width: auto;
+}
+
+.navbar-actions .btn {
+    white-space: nowrap;
+}
+
+@media (max-width: 991.98px) {
+    .navbar .navbar-nav .nav-link {
+        margin-right: 0;
+        padding: 10px 0;
+    }
+
+    .navbar .navbar-nav {
+        margin-top: 15px;
+        border-top: 1px solid #eeeeee;
+    }
+
+    .navbar-actions {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        padding: 15px 0;
+    }
+
+    .navbar-actions .btn {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    .pdf-viewer,
+    .cert-box iframe,
+    .cert-box embed {
+        height: 350px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .cert-box {
+        padding: 12px;
+    }
+
+    .pdf-viewer,
+    .cert-box iframe,
+    .cert-box embed {
+        height: 250px;
+    }
+
+    .pdf-buttons {
+        flex-direction: column;
+    }
+
+    .pdf-buttons .btn {
+        width: 100%;
+        flex: 1 1 auto;
+    }
+
+    .carousel-caption h1 {
+        font-size: 2rem;
+    }
+
+    .carousel-caption p {
+        font-size: 1rem !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .pdf-viewer,
+    .cert-box iframe,
+    .cert-box embed {
+        height: 220px;
+    }
+
+    .carousel-caption h1 {
+        font-size: 1.5rem;
+    }
+
+    .navbar-brand h3 {
+        font-size: 1.3rem;
+    }
 }
 
 /*** Project ***/
@@ -671,4 +798,39 @@ body.dark-mode {
 
 .copyright a:hover {
     color: var(--primary) !important;
+}
+
+/* =====================================
+   DARK MODE: CERTIFICATES AND NAVBAR
+===================================== */
+
+body.dark-mode .cert-box {
+    background-color: #1e1e1e;
+    color: #f1f1f1;
+    border-color: #444444;
+}
+
+body.dark-mode .cert-box h5 {
+    color: #f1f1f1;
+}
+
+body.dark-mode .pdf-viewer,
+body.dark-mode .cert-box iframe,
+body.dark-mode .cert-box embed {
+    background-color: #2a2a2a;
+    border-color: #555555;
+}
+
+body.dark-mode .navbar-light .navbar-toggler {
+    border-color: #666666;
+}
+
+body.dark-mode .navbar-actions .btn-outline-primary {
+    color: #f1f1f1;
+    border-color: #bb86fc;
+}
+
+body.dark-mode .navbar-actions .btn-outline-primary:hover {
+    color: #121212;
+    background-color: #bb86fc;
 }
