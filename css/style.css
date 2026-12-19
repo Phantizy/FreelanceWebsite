@@ -241,6 +241,34 @@ body.dark-mode {
     }
 }
 
+/* Dark Mode - Mobile Text */
+@media (max-width: 768px) {
+    body.dark-mode,
+    body.dark-mode p,
+    body.dark-mode span,
+    body.dark-mode h1,
+    body.dark-mode h2,
+    body.dark-mode h3,
+    body.dark-mode h4,
+    body.dark-mode h5,
+    body.dark-mode h6,
+    body.dark-mode a,
+    body.dark-mode li,
+    body.dark-mode label,
+    body.dark-mode small,
+    body.dark-mode strong {
+        color: #ffffff !important;
+    }
+
+    body.dark-mode .text-muted {
+        color: #ffffff !important;
+    }
+
+    body.dark-mode .navbar-toggler {
+        border-color: #ffffff;
+    }
+}
+
 /*** Features ***/
 .feature-row {
     box-shadow: 0 0 45px rgba(0, 0, 0, .08);
@@ -757,6 +785,13 @@ body.dark-mode {
     }
 }
 
+/* Move Projects and Awards Navigation Arrows Down */
+@media (max-width: 768px) {
+    .project-carousel .owl-nav,
+    .testimonial-carousel .owl-nav {
+        top: -45px;
+    }
+}
 
 /*** Footer ***/
 .footer {
